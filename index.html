@@ -1,0 +1,105 @@
+<b></b<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Dinç Oto | Araba Tamir</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🔧 Dinç Oto</h1>
+    <p>Profesyonel Araba Bakım & Onarım</p>
+    <button onclick="temaDegistir()">🌙 / ☀️ Tema Değiştir</button>
+</header>
+
+<!-- 🚗 ARAÇ SORUNU -->
+<section>
+    <h2>🚗 Aracınızda Ne Sorun Var?</h2>
+
+    <select id="ariza">
+        <option selected disabled>Bir sorun seçiniz</option>
+        <option>Araba garip ses çıkarıyor</option>
+        <option>Motor çok titriyor</option>
+        <option>Motor tekliyor</option>
+        <option>Frenlerden ses geliyor</option>
+        <option>Fren tutmuyor</option>
+        <option>Direksiyon titriyor</option>
+        <option>Araba çekişten düştü</option>
+        <option>Egzozdan siyah duman çıkıyor</option>
+        <option>Egzozdan beyaz duman çıkıyor</option>
+        <option>Yağ kaçırıyor</option>
+        <option>Su eksiltiyor</option>
+        <option>Hararet yapıyor</option>
+        <option>Marş basıyor ama çalışmıyor</option>
+        <option>Geç çalışıyor</option>
+        <option>Akü çabuk bitiyor</option>
+        <option>Vites geçişleri sert</option>
+        <option>Debriyaj kaçırıyor</option>
+        <option>Şanzımandan ses geliyor</option>
+        <option>Süspansiyon gıcırtı yapıyor</option>
+        <option>Klima soğutmuyor</option>
+        <option>Klima kötü koku yapıyor</option>
+        <option>Gösterge ışıkları yanıyor</option>
+        <option>Farlar zayıf yanıyor</option>
+        <option>Silecekler çalışmıyor</option>
+        <option>Araba stop ediyor</option>
+        <option>Hiç çalışmıyor</option>
+    </select>
+
+    <button onclick="arizaGoster()">Sorunu Göster</button>
+    <p id="arizaSonuc"></p>
+</section>
+
+<!-- 📅 RANDEVU -->
+<section>
+    <h2>📅 Randevu Al</h2>
+    <input type="text" id="isim" placeholder="Ad Soyad">
+    <input type="date" id="tarih">
+    <input type="time" id="saat">
+    <button onclick="randevuAl()">Randevu Oluştur</button>
+    <p id="randevuSonuc"></p>
+</section>
+
+<!-- ⭐ YORUMLAR + YILDIZ -->
+<section>
+    <h2>⭐ Müşteri Yorumları</h2>
+
+    <input type="text" id="yorumcu" placeholder="Adınız">
+
+    <div id="yildizlar">
+        <span onclick="puanVer(1)">★</span>
+        <span onclick="puanVer(2)">★</span>
+        <span onclick="puanVer(3)">★</span>
+        <span onclick="puanVer(4)">★</span>
+        <span onclick="puanVer(5)">★</span>
+    </div>
+
+    <textarea id="yorum" placeholder="Yorumunuzu yazın"></textarea>
+
+    <button onclick="yorumEkle()">Yorum Yap</button>
+
+    <ul id="yorumlar"></ul>
+</section><p id="ortalamaPuan">⭐ Ortalama Puan: 0 / 5</p>
+
+<!-- 📍 İLETİŞİM -->
+<section>
+    <h2>📍 İletişim & Konum</h2>
+    <p>📞 Telefon: +90 544 309 61 48</p>
+    <p>📧 Mail: dincoto@gmail.com</p>
+    <p>📌 Adres: Hürriyet, Taşocağı Cd. No:17, Kağıthane / İstanbul</p>
+
+    <iframe
+        src="https://maps.google.com/maps?q=kağıthane%20istanbul&t=&z=15&ie=UTF8&iwloc=&output=embed"
+        loading="lazy">
+    </iframe>
+</section>
+
+<footer>
+    <p>© 2025 Dinç Oto | Tüm Hakları Saklıdır</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
